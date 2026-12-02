@@ -12066,3 +12066,645 @@ body.public-talks-page .top-nav.site-nav :is(a, button):is(:hover, :focus-visibl
         top: -60px;
     }
 }
+
+/* Flames Worth Tending — Photo Essay */
+.flames-photo-essay {
+    --photo-essay-brass: #a78348;
+    --photo-essay-line: #a7834866;
+}
+
+.flames-photo-essay .blog-heading {
+    text-align: center;
+    padding-bottom: 0;
+    margin-bottom: 1.5rem;
+}
+
+.flames-photo-essay .blog-heading .photo-essay-kicker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.85rem;
+    max-width: 30rem;
+    margin: 1.25rem auto;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.flames-photo-essay .photo-essay-kicker::before,
+.flames-photo-essay .photo-essay-kicker::after,
+.flames-photo-essay .photo-essay-signoff::before,
+.flames-photo-essay .photo-essay-signoff::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--photo-essay-brass);
+}
+
+.flames-photo-essay .blog-heading h1.blog-title {
+    max-width: 13ch;
+    margin-inline: auto;
+    font-size: clamp(2.5rem, 6.5vw, 5rem);
+    line-height: 1.04;
+    text-wrap: balance;
+}
+
+/* Restyle the player's outer panel; keep the existing controls. */
+.flames-photo-essay .article-music {
+    position: static;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 47.5rem;
+    margin: 0 auto 1.5rem;
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--photo-essay-line);
+    border-radius: 6px;
+    background: transparent;
+    backdrop-filter: none;
+    box-shadow: none;
+}
+
+.flames-photo-essay .photo-essay-plate {
+    width: 100%;
+    max-width: 47.5rem;
+    margin: 0 auto 2.75rem;
+}
+
+.flames-photo-essay .photo-essay-plate img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+}
+
+.flames-photo-essay .photo-essay-plate figcaption {
+    margin-top: 0.75rem;
+    text-align: center;
+    font: italic 400 0.9rem/1.4 "Playfair Display", Georgia, serif;
+}
+
+.flames-photo-essay .photo-essay-signoff {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    max-width: 17rem;
+    margin: 3rem auto;
+    font: italic 400 1.5rem/1 "Playfair Display", Georgia, serif;
+}
+
+@media (max-width: 700px) {
+    .flames-photo-essay .article-music {
+        padding-inline: 0.65rem;
+    }
+
+    .flames-photo-essay .photo-essay-plate {
+        margin-bottom: 2rem;
+    }
+}
+
+.flames-photo-essay .photo-essay-signoff img {
+    display: block;
+    width: 72px;
+    height: auto;
+    flex: 0 0 auto;
+}
+
+.flames-photo-essay img[src$="/fence.png"] {
+    filter: grayscale(100%);
+}
+
+.flames-photo-essay .fence-photo-opening {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    align-items: start;
+    gap: 1.5rem;
+    margin-block: 1.5rem 2rem;
+}
+
+.flames-photo-essay .fence-photo-opening > p,
+.flames-photo-essay .fence-photo-opening > .fence-photo {
+    min-width: 0;
+    margin: 0;
+}
+
+.flames-photo-essay .fence-photo-opening > .fence-photo > img {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border: 7px solid #fffdf7;
+    box-shadow: 0 1px 5px rgb(0 0 0 / 16%);
+    filter: grayscale(100%);
+}
+
+.flames-photo-essay .fence-photo > figcaption {
+    margin-top: 0.55rem;
+    text-align: center;
+    font: italic 0.95rem/1.4 "Playfair Display", Georgia, serif;
+}
+
+@media (max-width: 700px) {
+    .flames-photo-essay .fence-photo-opening {
+        grid-template-columns: minmax(0, 4fr) minmax(0, 4.6fr);
+        gap: 1rem;
+    }
+}
+
+.flames-photo-essay .fence-photo > .article-image-trigger {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+/* Keep the fence photo black and white in the expanded viewer. */
+#article-image-viewer img[src$="/fence.png"] {
+    filter: grayscale(100%);
+}
+
+.flames-photo-essay .fence-photo > .article-image-trigger > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    border: 8px solid #fff;
+}
+
+.flames-photo-essay .photo-essay-plate > .article-image-trigger {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.article-image-trigger > img[src$="/blog4.png"],
+#article-image-viewer img[src$="/blog4.png"] {
+    filter: grayscale(100%);
+}
+
+.article-image-trigger > img[src$="/gib.png"],
+#article-image-viewer img[src$="/gib.png"] {
+    filter: grayscale(100%);
+}
+
+#stamp-notes-dialog:has(
+    #stamp-notes-image[src$="stampJ-front.png"]
+) .stamp-notes-back {
+    background-color: #b5d0bc;
+    background-image: none;
+    color: #123f3b;
+}
+
+/* Public Post outline dropdown */
+.public-talks-page .newspaper-header {
+    position: relative;
+    z-index: 10;
+}
+
+.public-talks-page .newspaper-info:has(.pt-outline-index) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    overflow: visible;
+}
+
+.public-talks-page .newspaper-info > .pt-outline-index {
+    grid-column: 2;
+    grid-row: 1;
+    position: relative;
+    justify-self: center;
+    margin: 0;
+}
+
+.public-talks-page .newspaper-info > .accessibility-menu {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    margin: 0;
+}
+
+/* The index occupies the center position instead of the date. */
+.public-talks-page .newspaper-info:has(.pt-outline-index) > #current-date {
+    display: none;
+}
+
+.public-talks-page .pt-outline-index > summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 8px;
+    color: #263d36;
+    font: 600 0.75rem/1.2 "DM Sans", sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    list-style: none;
+    cursor: pointer;
+}
+
+.public-talks-page .pt-outline-index > summary::-webkit-details-marker {
+    display: none;
+}
+
+.public-talks-page .pt-outline-index > summary::after {
+    content: "▾";
+    font-size: 0.85rem;
+}
+
+.public-talks-page .pt-outline-index[open] > summary::after {
+    content: "▴";
+}
+
+.public-talks-page .pt-outline-panel {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(340px, calc(100vw - 48px));
+    box-sizing: border-box;
+    padding: 8px 14px;
+    border: 1px solid #ab9575;
+    background: #eee0c6;
+    box-shadow: 0 8px 20px rgb(43 31 16 / 16%);
+}
+
+.public-talks-page .pt-outline-panel > button {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 0;
+    border: 0;
+    border-bottom: 1px solid #ab957566;
+    border-radius: 0;
+    background: transparent;
+    color: #28251e;
+    font: 400 1rem/1.4 "Playfair Display", Georgia, serif;
+    text-align: left;
+    cursor: pointer;
+}
+
+.public-talks-page .pt-outline-panel > button:last-child {
+    border-bottom: 0;
+}
+
+.public-talks-page .pt-outline-number {
+    flex: 0 0 2rem;
+    color: #24574e;
+    font-weight: 600;
+}
+
+.public-talks-page .pt-outline-panel > button:hover {
+    color: #24574e;
+}
+
+.public-talks-page .pt-outline-index :is(summary, button):focus-visible {
+    outline: 2px solid #24574e;
+    outline-offset: 3px;
+}
+
+.public-talks-page .stamp-grid > .stamp-card[hidden] {
+    display: none !important;
+}
+
+/* Mobile: index gets its own centered row. */
+@media (max-width: 700px) {
+    .public-talks-page .newspaper-info:has(.pt-outline-index) {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0 8px;
+    }
+
+    .public-talks-page .newspaper-info > .accessibility-menu {
+        grid-column: 2;
+    }
+
+    .public-talks-page .newspaper-info > .pt-outline-index {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+}
+
+/* Public Post — green folder dropdown */
+.public-talks-page #pt-outline-index {
+    --folder-green: #173e35;
+    --folder-cream: #fff1d4;
+    --folder-brass: #c4a16a;
+}
+
+/* Dropdown body */
+.public-talks-page #pt-outline-index > .pt-outline-panel {
+    position: absolute;
+    top: calc(100% + 30px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(410px, calc(100vw - 40px));
+    box-sizing: border-box;
+    padding: 12px 16px;
+
+    border: 1px solid var(--folder-brass);
+    border-radius: 0 8px 8px 8px;
+    background: var(--folder-green);
+    color: var(--folder-cream);
+    box-shadow:
+        inset 0 0 0 3px rgb(255 241 212 / 4%),
+        0 10px 24px rgb(30 25 15 / 25%);
+
+    max-height: min(420px, 65vh);
+    max-height: min(420px, 65dvh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--folder-brass) var(--folder-green);
+}
+
+/* Projecting folder tab */
+.public-talks-page #pt-outline-index[open]::before {
+    content: "OUTLINE INDEX";
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(410px, calc(100vw - 40px));
+    height: 29px;
+    box-sizing: border-box;
+    padding: 7px 16px 0;
+
+    background: var(--folder-green);
+    color: var(--folder-cream);
+    border: 1px solid var(--folder-brass);
+    border-bottom: 0;
+    border-radius: 8px 16px 0 0;
+
+    /* Only the left portion forms the raised tab. */
+    clip-path: polygon(
+        0 0,
+        52% 0,
+        57% 100%,
+        0 100%
+    );
+
+    font: 600 0.72rem/1.4 "DM Sans", sans-serif;
+    letter-spacing: 0.14em;
+    pointer-events: none;
+}
+
+/* Menu entries */
+.public-talks-page #pt-outline-index .pt-outline-panel > button {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 52px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 14px 8px;
+
+    border: 0;
+    border-bottom: 1px solid rgb(196 161 106 / 55%);
+    border-radius: 0;
+    background: transparent;
+    color: var(--folder-cream);
+
+    font: 400 1rem/1.4 "Playfair Display", Georgia, serif;
+    text-align: left;
+    text-transform: none;
+    letter-spacing: normal;
+    cursor: pointer;
+}
+
+/* Reset option spans the full row */
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button[data-outline="all"] {
+    display: block;
+}
+
+/* Brass numbers and vertical divider */
+.public-talks-page #pt-outline-index .pt-outline-number {
+    box-sizing: border-box;
+    padding-right: 10px;
+    border-right: 1px solid rgb(196 161 106 / 55%);
+    color: var(--folder-brass);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Keep titles aligned to the left */
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button > span:last-child {
+    min-width: 0;
+    text-align: left;
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button:last-child {
+    border-bottom: 0;
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button:is(:hover, :focus-visible) {
+    background: rgb(196 161 106 / 23%);
+    color: var(--folder-cream);
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button:focus-visible {
+    outline: 2px solid var(--folder-brass);
+    outline-offset: -2px;
+}
+
+/* Brass scrollbar */
+.public-talks-page #pt-outline-index
+.pt-outline-panel::-webkit-scrollbar {
+    width: 8px;
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel::-webkit-scrollbar-track {
+    background: var(--folder-green);
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel::-webkit-scrollbar-thumb {
+    background: var(--folder-brass);
+    border: 2px solid var(--folder-green);
+    border-radius: 6px;
+}
+
+/* Public Post — forest-green correspondence folder */
+.public-talks-page #pt-outline-index {
+    --folder-green: #173e35;
+    --folder-cream: #fff1d4;
+    --folder-brass: #c4a16a;
+    --folder-paper:
+        radial-gradient(
+            ellipse at 20% 10%,
+            rgb(255 241 212 / 5%),
+            transparent 65%
+        ),
+        linear-gradient(
+            110deg,
+            rgb(0 0 0 / 7%),
+            transparent 45%,
+            rgb(0 0 0 / 9%)
+        );
+}
+
+/* Raised folder tab */
+.public-talks-page #pt-outline-index[open]::before {
+    content: "OUTLINE INDEX";
+    position: absolute;
+    top: calc(100% + 3px);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+
+    box-sizing: border-box;
+    width: min(410px, calc(100vw - 40px));
+    height: 34px;
+    padding: 9px 19px;
+
+    background:
+        var(--folder-paper),
+        var(--folder-green);
+    color: var(--folder-cream);
+
+    border: 1px solid var(--folder-brass);
+    border-bottom: 0;
+    border-radius: 11px 18px 0 0;
+    clip-path: polygon(
+        0 0,
+        55% 0,
+        57% 5%,
+        59% 22%,
+        61% 70%,
+        63% 100%,
+        0 100%
+    );
+
+    font: 600 0.8rem/1.2 "DM Sans", sans-serif;
+    letter-spacing: 0.13em;
+    pointer-events: none;
+}
+
+/* Folder body */
+.public-talks-page #pt-outline-index > .pt-outline-panel {
+    position: absolute;
+    top: calc(100% + 36px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    box-sizing: border-box;
+    width: min(410px, calc(100vw - 40px));
+    max-height: min(480px, 65vh);
+    max-height: min(480px, 65dvh);
+    padding: 8px 16px 12px;
+
+    border: 2px solid var(--folder-brass);
+    border-radius: 0 13px 13px 13px;
+    background:
+        var(--folder-paper),
+        var(--folder-green);
+    color: var(--folder-cream);
+
+    box-shadow:
+        inset 0 0 0 2px rgb(255 241 212 / 5%),
+        0 3px 5px rgb(35 25 10 / 18%),
+        0 12px 22px rgb(35 25 10 / 24%);
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--folder-brass) var(--folder-green);
+}
+
+/* Cream titles, brass rules */
+.public-talks-page #pt-outline-index .pt-outline-panel > button {
+    display: grid;
+    grid-template-columns: 54px minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 62px;
+    margin: 0;
+    padding: 14px 6px;
+
+    border: 0;
+    border-bottom: 1px solid rgb(196 161 106 / 70%);
+    border-radius: 0;
+    background: transparent;
+    color: var(--folder-cream);
+
+    font: 400 1.1rem/1.35 "Playfair Display", Georgia, serif;
+    letter-spacing: normal;
+    text-align: left;
+    text-transform: none;
+    cursor: pointer;
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button[data-outline="all"] {
+    display: block;
+    min-height: 50px;
+    padding-top: 9px;
+}
+
+.public-talks-page #pt-outline-index .pt-outline-number {
+    align-self: stretch;
+    box-sizing: border-box;
+    padding-right: 12px;
+    border-right: 1px solid rgb(196 161 106 / 65%);
+    color: var(--folder-brass);
+    font-size: 1.2rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button > span:last-child {
+    min-width: 0;
+    text-align: left;
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button:is(:hover, :focus-visible) {
+    background: rgb(196 161 106 / 28%);
+    color: var(--folder-cream);
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel > button:focus-visible {
+    outline: 2px solid var(--folder-brass);
+    outline-offset: -2px;
+}
+
+/* Rounded brass scrollbar */
+.public-talks-page #pt-outline-index
+.pt-outline-panel::-webkit-scrollbar {
+    width: 11px;
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel::-webkit-scrollbar-track {
+    background: var(--folder-green);
+}
+
+.public-talks-page #pt-outline-index
+.pt-outline-panel::-webkit-scrollbar-thumb {
+    background: var(--folder-brass);
+    border: 3px solid var(--folder-green);
+    border-radius: 12px;
+}
